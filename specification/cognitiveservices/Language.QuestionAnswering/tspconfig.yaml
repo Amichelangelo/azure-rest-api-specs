@@ -12,3 +12,9 @@ options:
     emitter-output-dir: "{project-root}/.."
     examples-dir: "{project-root}/examples"
     output-file: "{azure-resource-provider-folder}/Language/{version-status}/{version}/questionanswering.json"
+  "@azure-tools/typespec-python":
+    package-dir: "azure-ai-language-QuestionAnswering"
+    namespace: "Azure.AI.Language.QuestionAnswering"
+    flavor: "azure"
+    generate-test: true
+    generate-sample: true
